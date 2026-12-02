@@ -4,18 +4,18 @@
         <title>Mises à jour de The Grand Arena</title>
         <description>Les dernières mises à jour pour l'application The Grand Arena.</description>
         <item>
-            <title>The Grand Arena 1.0.0 (Build 15)</title>
-            <sparkle:version>15</sparkle:version>
+            <title>The Grand Arena 1.0.0 (Build 16)</title>
+            <sparkle:version>16</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
-            <pubDate>Wed, 02 Dec 2026 10:27:29 +0000</pubDate>
-            <sparkle:releaseNotesLink>https://github.com/cr0r1/the-grand-arena-releases/releases/tag/v1.0.0-15</sparkle:releaseNotesLink>
+            <pubDate>Wed, 02 Dec 2026 10:34:56 +0000</pubDate>
+            <sparkle:releaseNotesLink>https://github.com/cr0r1/the-grand-arena-releases/releases/tag/v1.0.0-16</sparkle:releaseNotesLink>
             
-            <enclosure url="https://github.com/cr0r1/the-grand-arena-releases/releases/download/v1.0.0-15/The_Grand_Arena.zip"
-                       sparkle:version="15"
+            <enclosure url="https://github.com/cr0r1/the-grand-arena-releases/releases/download/v1.0.0-16/The_Grand_Arena.zip"
+                       sparkle:version="16"
                        sparkle:shortVersionString="1.0.0"
-                       length="136479578"
+                       length="136478999"
                        type="application/octet-stream"
-                       sparkle:edSignature="Y6Fh6DR3atP0mZ2EKP6mefkzvV1AKByOspfDLyBYej59leyEA/8bVepd+to1xjeZ9Dl7yeDRHYhzjFG0RNWrCA==" />
+                       sparkle:edSignature="LHcOGOJilnFkRj41qbRMCJCcQAoxjD9ayo0SO6CV06UP/wyoygAuDRSY4RjiRYiqT6iU5uebj/6ppIkh2gQmBQ==" />
         </item>
     </channel>
 </rss>
